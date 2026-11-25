@@ -8,12 +8,10 @@ title: "Impressum"
 
 Paul Hoffmann
 
-Saarstraße 54
+Georg-August-Zinn-Str. 21
 
-61169 Friedberg (Hessen)
+61350 Bad Homburg vor der Höhe
 
 ## Kontaktmöglichkeiten
 
 **E-Mail-Adresse:** [admin@phfn.de](mailto:admin@phfn.de)
-
-[Erstellt mit kostenlosem Datenschutz-Generator.de von Dr. Thomas Schwenke](https://datenschutz-generator.de/?l=de)
