@@ -1,7 +1,7 @@
 baseURL = "https://phfn.de/"
 locale = "de-DE"
 defaultContentLanguage = "de"
-title = "Paul Hoffmanns Blog"
+title = "Paul Hoffmanns"
 enableRobotsTXT = true
 disableKinds = ["taxonomy", "term"]
 
