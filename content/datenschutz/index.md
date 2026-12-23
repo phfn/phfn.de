@@ -31,12 +31,11 @@ Stand: 19. November 2026
 
 ## Verantwortlicher
 
-Vorname, Name / Firma  
-Straße, Hausnr.  
-PLZ, Ort, Land
+Paul Hoffmann
+Georg-August-Zinn-Straße 21
+61350, Bad Homburg
 
-E-Mail-Adresse: [vorname.name@beispielsdomain.eu](mailto:vorname.name@beispielsdomain.eu)
-
+E-Mail-Adresse: [admin@phfn.de](mailto:admin@phfn.de)
 ## Übersicht der Verarbeitungen
 
 Die nachfolgende Übersicht fasst die Arten der verarbeiteten Daten und die Zwecke ihrer Verarbeitung zusammen und verweist auf die betroffenen Personen.
